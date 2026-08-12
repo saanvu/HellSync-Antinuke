@@ -1,6 +1,5 @@
 require('dotenv').config();
-const { GatewayIntentBits, Partials, Collection, PermissionsBitField } = require('discord.js');
-const { GatewayClient } = require('@hellsync/sdk');
+const { Client, GatewayIntentBits, Partials, Collection, PermissionsBitField } = require('discord.js');
 const { getGuildTrusted } = require('./trustedStore');
 const { RiskEngine } = require('./security/engine');
 const { AuditDetector } = require('./security/detector');
@@ -9,17 +8,7 @@ const { getLogChannel } = require('./security/logger');
 const { definitions: slashCommandDefinitions, executeSlash } = require('./slashCommands');
 
 const PREFIX = process.env.PREFIX || 'hs!';
-const client = new GatewayClient({
-  manifest: {
-    name: 'hellsync-anti-nuke',
-    version: require('./package.json').version,
-    commands: slashCommandDefinitions,
-    events: ['channelCreate', 'channelDelete', 'channelUpdate', 'roleCreate', 'roleDelete', 'roleUpdate', 'guildBanAdd', 'guildMemberAdd', 'guildMemberRemove', 'guildMemberUpdate', 'messageCreate'],
-    capabilities: ['anti-spam', 'anti-nuke', 'audit-log-monitoring'],
-  },
-  intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMembers, GatewayIntentBits.GuildMessages, GatewayIntentBits.GuildModeration, GatewayIntentBits.GuildEmojisAndStickers, GatewayIntentBits.MessageContent],
-  partials: [Partials.Channel, Partials.Message, Partials.User, Partials.GuildMember],
-});
+const client = new Client({ intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMembers, GatewayIntentBits.GuildMessages, GatewayIntentBits.GuildModeration, GatewayIntentBits.GuildEmojisAndStickers, GatewayIntentBits.MessageContent], partials: [Partials.Channel, Partials.Message, Partials.User, Partials.GuildMember] });
 client.commands = new Collection();
 const engine = new RiskEngine(client); new AuditDetector(client, engine).bind();
 const messageCounters = new Map();
@@ -30,6 +19,18 @@ async function logTimeout(guildObject, target, reason) {
 }
 client.once('ready', async () => {
   console.log(`HellSync online as ${client.user.tag} across ${client.guilds.cache.size} server(s).`);
+  try {
+    if (process.env.GUILD_ID) {
+      const guild = await client.guilds.fetch(process.env.GUILD_ID);
+      await guild.commands.set(slashCommandDefinitions);
+      console.log(`Registered ${slashCommandDefinitions.length} slash commands in guild ${guild.id}.`);
+    } else {
+      await client.application.commands.set(slashCommandDefinitions);
+      console.log(`Registered ${slashCommandDefinitions.length} global slash commands.`);
+    }
+  } catch (error) {
+    console.error('Failed to register slash commands:', error);
+  }
 });
 
 client.on('interactionCreate', async (interaction) => {
@@ -73,4 +74,5 @@ client.on('messageCreate', async (message) => {
 client.on('error', (error) => console.error('Discord client error:', error));
 process.on('unhandledRejection', (error) => console.error('Unhandled rejection:', error));
 process.on('uncaughtException', (error) => console.error('Uncaught exception:', error));
-client.login();
+if (!process.env.DISCORD_TOKEN) throw new Error('Missing DISCORD_TOKEN in .env.');
+client.login(process.env.DISCORD_TOKEN);

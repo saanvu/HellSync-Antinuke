@@ -12,7 +12,6 @@
     "deploy:commands": "node deploy-commands.js"
   },
   "dependencies": {
-    "@hellsync/sdk": "file:../HellSync Gateway/packages/sdk-js",
     "discord.js": "^14.15.3",
     "js-yaml": "^4.1.0",
     "dotenv": "^16.4.5"

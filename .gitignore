@@ -1,7 +1,0 @@
-.env
-node_modules/
-.cache/
-security-data.json
-*.tmp
-npm-debug.log*
-yarn-error.log*

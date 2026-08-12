@@ -1,0 +1,777 @@
+{
+  "guilds": {
+    "1479858044299907235": {
+      "config": {
+        "enabled": true,
+        "correlationWindowMs": 10000,
+        "auditLogMaxAgeMs": 12000,
+        "auditLogCooldownMs": 1000,
+        "riskDecayIntervalMs": 30000,
+        "riskDecayAmount": 8,
+        "ignoredUsers": [],
+        "ignoredRoles": [],
+        "ignoredChannels": [],
+        "ignoredCategories": [],
+        "ignoredBots": [],
+        "actionRisk": {
+          "CHANNEL_CREATE": 10,
+          "CHANNEL_DELETE": 35,
+          "CHANNEL_UPDATE": 15,
+          "CATEGORY_CREATE": 10,
+          "CATEGORY_DELETE": 35,
+          "CATEGORY_UPDATE": 15,
+          "ROLE_CREATE": 15,
+          "ROLE_DELETE": 40,
+          "ROLE_UPDATE": 20,
+          "ROLE_POSITION_CHANGE": 20,
+          "ADMIN_PERMISSION_GRANTED": 80,
+          "WEBHOOK_CREATE": 30,
+          "WEBHOOK_DELETE": 30,
+          "WEBHOOK_UPDATE": 15,
+          "BOT_INVITED": 100,
+          "MEMBER_BAN": 25,
+          "MEMBER_KICK": 20,
+          "TIMEOUT_MEMBER": 10,
+          "EMOJI_CREATE": 10,
+          "EMOJI_DELETE": 10,
+          "EMOJI_UPDATE": 10,
+          "STICKER_CREATE": 10,
+          "STICKER_DELETE": 10,
+          "STICKER_UPDATE": 10,
+          "INTEGRATION_CREATE": 25,
+          "INTEGRATION_DELETE": 25,
+          "GUILD_UPDATE": 40,
+          "VANITY_URL_CHANGE": 150,
+          "SELF_ROLE_ESCALATION": 100,
+          "REMOVE_BOT_PERMISSIONS": 120,
+          "DELETE_LOG_CHANNEL": 120,
+          "THREAD_CREATE": 8,
+          "THREAD_DELETE": 20,
+          "THREAD_UPDATE": 10
+        },
+        "levels": [
+          {
+            "min": 200,
+            "action": "ban"
+          },
+          {
+            "min": 160,
+            "action": "strip_roles"
+          },
+          {
+            "min": 120,
+            "action": "timeout"
+          },
+          {
+            "min": 80,
+            "action": "warn"
+          },
+          {
+            "min": 50,
+            "action": "log"
+          }
+        ],
+        "timeoutMs": 86400000,
+        "protectedChannelNames": [
+          "hellsync-logs",
+          "mod-logs",
+          "audit-logs",
+          "backups"
+        ],
+        "dangerousPermissions": [
+          "8",
+          "268435456",
+          "16",
+          "4",
+          "2",
+          "536870912",
+          "32"
+        ]
+      },
+      "users": {
+        "1530906791888814290": {
+          "risk": 520,
+          "highestRisk": 520,
+          "totalIncidents": 13,
+          "punishments": [
+            {
+              "at": 1785258042424,
+              "action": "timeout (insufficient hierarchy/permission)",
+              "risk": 120
+            },
+            {
+              "at": 1785258045579,
+              "action": "strip_roles",
+              "risk": 160
+            },
+            {
+              "at": 1785258047923,
+              "action": "ban",
+              "risk": 200
+            }
+          ],
+          "dailyRisk": [
+            {
+              "at": 1785258038518,
+              "points": 40
+            },
+            {
+              "at": 1785258039686,
+              "points": 40
+            },
+            {
+              "at": 1785258041432,
+              "points": 40
+            },
+            {
+              "at": 1785258043318,
+              "points": 40
+            },
+            {
+              "at": 1785258046102,
+              "points": 40
+            },
+            {
+              "at": 1785258048390,
+              "points": 40
+            },
+            {
+              "at": 1785258063557,
+              "points": 40
+            },
+            {
+              "at": 1785258077047,
+              "points": 40
+            },
+            {
+              "at": 1785258081495,
+              "points": 40
+            },
+            {
+              "at": 1785258097886,
+              "points": 40
+            },
+            {
+              "at": 1785258103351,
+              "points": 40
+            },
+            {
+              "at": 1785258107381,
+              "points": 40
+            },
+            {
+              "at": 1785258109710,
+              "points": 40
+            }
+          ],
+          "lastIncident": 1785258109710,
+          "notes": [],
+          "lastRiskUpdatedAt": 1785258109710
+        },
+        "954141599187738694": {
+          "risk": 52,
+          "highestRisk": 52,
+          "totalIncidents": 3,
+          "punishments": [
+            {
+              "at": 1785259391311,
+              "action": "log (insufficient hierarchy/permission)",
+              "risk": 52
+            }
+          ],
+          "dailyRisk": [
+            {
+              "at": 1785259324994,
+              "points": 20
+            },
+            {
+              "at": 1785259335657,
+              "points": 20
+            },
+            {
+              "at": 1785259390804,
+              "points": 20
+            }
+          ],
+          "lastIncident": 1785259390804,
+          "notes": [],
+          "lastRiskUpdatedAt": 1785259390804
+        },
+        "715621848489918495": {
+          "risk": 30,
+          "highestRisk": 35,
+          "totalIncidents": 7,
+          "punishments": [],
+          "dailyRisk": [
+            {
+              "at": 1785272843086,
+              "points": 10
+            },
+            {
+              "at": 1785272848504,
+              "points": 15
+            },
+            {
+              "at": 1785273433812,
+              "points": 35
+            },
+            {
+              "at": 1785347726185,
+              "points": 10
+            },
+            {
+              "at": 1785347729436,
+              "points": 15
+            },
+            {
+              "at": 1785354198106,
+              "points": 15
+            },
+            {
+              "at": 1785354201988,
+              "points": 15
+            }
+          ],
+          "lastIncident": 1785354201988,
+          "notes": [],
+          "lastRiskUpdatedAt": 1785354201988
+        },
+        "557628352828014614": {
+          "risk": 50,
+          "highestRisk": 50,
+          "totalIncidents": 5,
+          "punishments": [
+            {
+              "at": 1785360687024,
+              "action": "log (insufficient hierarchy/permission)",
+              "risk": 50
+            },
+            {
+              "at": 1785441092417,
+              "action": "log (insufficient hierarchy/permission)",
+              "risk": 50
+            }
+          ],
+          "dailyRisk": [
+            {
+              "at": 1785360675356,
+              "points": 15
+            },
+            {
+              "at": 1785360686440,
+              "points": 35
+            },
+            {
+              "at": 1785440584644,
+              "points": 10
+            },
+            {
+              "at": 1785441074669,
+              "points": 15
+            },
+            {
+              "at": 1785441091910,
+              "points": 35
+            }
+          ],
+          "lastIncident": 1785441091910,
+          "notes": [],
+          "lastRiskUpdatedAt": 1785441091910
+        },
+        "155149108183695360": {
+          "risk": 10,
+          "highestRisk": 10,
+          "totalIncidents": 1,
+          "punishments": [],
+          "dailyRisk": [
+            {
+              "at": 1785447831427,
+              "points": 10
+            }
+          ],
+          "lastIncident": 1785447831427,
+          "notes": [],
+          "lastRiskUpdatedAt": 1785447831427
+        }
+      },
+      "incidents": [
+        {
+          "id": "1785258038518-1531707965550362684",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1479875218896978051",
+          "points": 40,
+          "risk": 40,
+          "auditLogId": "1531707965550362684",
+          "createdAt": 1785258038518,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785258039686-1531707968423333988",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522697489579512029",
+          "points": 40,
+          "risk": 80,
+          "auditLogId": "1531707968423333988",
+          "createdAt": 1785258039686,
+          "punishment": "warn",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258041432-1531707970709356564",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522697170795364533",
+          "points": 40,
+          "risk": 120,
+          "auditLogId": "1531707970709356564",
+          "createdAt": 1785258041432,
+          "punishment": "timeout (insufficient hierarchy/permission)",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258043318-1531707973410492618",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522697121310969876",
+          "points": 40,
+          "risk": 160,
+          "auditLogId": "1531707973410492618",
+          "createdAt": 1785258043318,
+          "punishment": "strip_roles",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258046102-1531707975897583799",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522697039048347800",
+          "points": 40,
+          "risk": 200,
+          "auditLogId": "1531707975897583799",
+          "createdAt": 1785258046102,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258048390-1531707981631062318",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522696991992320030",
+          "points": 40,
+          "risk": 240,
+          "auditLogId": "1531707981631062318",
+          "createdAt": 1785258048390,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258063557-1531707985477238846",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522698287550038206",
+          "points": 40,
+          "risk": 280,
+          "auditLogId": "1531707985477238846",
+          "createdAt": 1785258063557,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258077047-1531707989419884847",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522698021291163879",
+          "points": 40,
+          "risk": 320,
+          "auditLogId": "1531707989419884847",
+          "createdAt": 1785258077047,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258081495-1531707995057164408",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522698626244284506",
+          "points": 40,
+          "risk": 360,
+          "auditLogId": "1531707995057164408",
+          "createdAt": 1785258081495,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258097886-1531707998383112254",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522698665792245880",
+          "points": 40,
+          "risk": 400,
+          "auditLogId": "1531707998383112254",
+          "createdAt": 1785258097886,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258103351-1531708000438452326",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522698729424163066",
+          "points": 40,
+          "risk": 440,
+          "auditLogId": "1531708000438452326",
+          "createdAt": 1785258103351,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258107381-1531708004163125501",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522698770599379105",
+          "points": 40,
+          "risk": 480,
+          "auditLogId": "1531708004163125501",
+          "createdAt": 1785258107381,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785258109710-1531708006843023620",
+          "action": "ROLE_DELETE",
+          "executorId": "1530906791888814290",
+          "executorTag": "HellSync Colors#4713",
+          "targetId": "1522696805194928148",
+          "points": 40,
+          "risk": 520,
+          "auditLogId": "1531708006843023620",
+          "createdAt": 1785258109710,
+          "punishment": "ban",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785259324994-1531713353225998401",
+          "action": "ROLE_UPDATE",
+          "executorId": "954141599187738694",
+          "executorTag": "somanyavocadosinatrenchcoat",
+          "targetId": "1531713003232428232",
+          "points": 20,
+          "risk": 20,
+          "auditLogId": "1531713353225998401",
+          "createdAt": 1785259324994,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785259335657-1531713353225998401",
+          "action": "ROLE_UPDATE",
+          "executorId": "954141599187738694",
+          "executorTag": "somanyavocadosinatrenchcoat",
+          "targetId": "1531713003232428232",
+          "points": 20,
+          "risk": 40,
+          "auditLogId": "1531713353225998401",
+          "createdAt": 1785259335657,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785259390804-1531713629332832480",
+          "action": "ROLE_UPDATE",
+          "executorId": "954141599187738694",
+          "executorTag": "somanyavocadosinatrenchcoat",
+          "targetId": "1531713003232428232",
+          "points": 20,
+          "risk": 52,
+          "auditLogId": "1531713629332832480",
+          "createdAt": 1785259390804,
+          "punishment": "log (insufficient hierarchy/permission)",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785272843086-1531770064301326348",
+          "action": "CHANNEL_CREATE",
+          "executorId": "715621848489918495",
+          "executorTag": "Astro#6712",
+          "targetId": "1531770064301326347",
+          "points": 10,
+          "risk": 10,
+          "auditLogId": "1531770064301326348",
+          "createdAt": 1785272843086,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785272848504-1531770088565379197",
+          "action": "CHANNEL_UPDATE",
+          "executorId": "715621848489918495",
+          "executorTag": "Astro#6712",
+          "targetId": "1531770064301326347",
+          "points": 15,
+          "risk": 25,
+          "auditLogId": "1531770088565379197",
+          "createdAt": 1785272848504,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785273433812-1531772543407755274",
+          "action": "CHANNEL_DELETE",
+          "executorId": "715621848489918495",
+          "executorTag": "Astro#6712",
+          "targetId": "1531770064301326347",
+          "points": 35,
+          "risk": 35,
+          "auditLogId": "1531772543407755274",
+          "createdAt": 1785273433812,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785347726185-1532084148078907563",
+          "action": "CHANNEL_CREATE",
+          "executorId": "715621848489918495",
+          "executorTag": "Astro#6712",
+          "targetId": "1532084148078907562",
+          "points": 10,
+          "risk": 10,
+          "auditLogId": "1532084148078907563",
+          "createdAt": 1785347726185,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785347729436-1532084161714585653",
+          "action": "CHANNEL_UPDATE",
+          "executorId": "715621848489918495",
+          "executorTag": "Astro#6712",
+          "targetId": "1532084148078907562",
+          "points": 15,
+          "risk": 25,
+          "auditLogId": "1532084161714585653",
+          "createdAt": 1785347729436,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785354198106-1532111293320921192",
+          "action": "CHANNEL_UPDATE",
+          "executorId": "715621848489918495",
+          "executorTag": "Astro#6712",
+          "targetId": "1532084148078907562",
+          "points": 15,
+          "risk": 15,
+          "auditLogId": "1532111293320921192",
+          "createdAt": 1785354198106,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785354201988-1532111293320921192",
+          "action": "CHANNEL_UPDATE",
+          "executorId": "715621848489918495",
+          "executorTag": "Astro#6712",
+          "targetId": "1532084148078907562",
+          "points": 15,
+          "risk": 30,
+          "auditLogId": "1532111293320921192",
+          "createdAt": 1785354201988,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785360675356-1532138460721319938",
+          "action": "CHANNEL_UPDATE",
+          "executorId": "557628352828014614",
+          "executorTag": "Ticket Tool#4843",
+          "targetId": "1531068127037751337",
+          "points": 15,
+          "risk": 15,
+          "auditLogId": "1532138460721319938",
+          "createdAt": 1785360675356,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785360686440-1532138507018043558",
+          "action": "CHANNEL_DELETE",
+          "executorId": "557628352828014614",
+          "executorTag": "Ticket Tool#4843",
+          "targetId": "1531068127037751337",
+          "points": 35,
+          "risk": 50,
+          "auditLogId": "1532138507018043558",
+          "createdAt": 1785360686440,
+          "punishment": "log (insufficient hierarchy/permission)",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785440584644-1532473624706027741",
+          "action": "CHANNEL_CREATE",
+          "executorId": "557628352828014614",
+          "executorTag": "Ticket Tool#4843",
+          "targetId": "1532473624706027740",
+          "points": 10,
+          "risk": 10,
+          "auditLogId": "1532473624706027741",
+          "createdAt": 1785440584644,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785441074669-1532475680166641786",
+          "action": "CHANNEL_UPDATE",
+          "executorId": "557628352828014614",
+          "executorTag": "Ticket Tool#4843",
+          "targetId": "1532473624706027740",
+          "points": 15,
+          "risk": 15,
+          "auditLogId": "1532475680166641786",
+          "createdAt": 1785441074669,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        },
+        {
+          "id": "1785441091910-1532475752635957479",
+          "action": "CHANNEL_DELETE",
+          "executorId": "557628352828014614",
+          "executorTag": "Ticket Tool#4843",
+          "targetId": "1532473624706027740",
+          "points": 35,
+          "risk": 50,
+          "auditLogId": "1532475752635957479",
+          "createdAt": 1785441091910,
+          "punishment": "log (insufficient hierarchy/permission)",
+          "rollback": "Restored successfully"
+        },
+        {
+          "id": "1785447831427-1532504020072267818",
+          "action": "TIMEOUT_MEMBER",
+          "executorId": "155149108183695360",
+          "executorTag": "Dyno#3861",
+          "targetId": "1232366991134822400",
+          "points": 10,
+          "risk": 10,
+          "auditLogId": "1532504020072267818",
+          "createdAt": 1785447831427,
+          "punishment": "none",
+          "rollback": "Deferred: risk below response threshold"
+        }
+      ],
+      "cooldowns": {},
+      "settings": {
+        "antispamEnabled": true
+      }
+    },
+    "1487873064103317596": {
+      "config": {
+        "enabled": true,
+        "correlationWindowMs": 10000,
+        "auditLogMaxAgeMs": 12000,
+        "auditLogCooldownMs": 1000,
+        "riskDecayIntervalMs": 30000,
+        "riskDecayAmount": 8,
+        "ignoredUsers": [],
+        "ignoredRoles": [],
+        "ignoredChannels": [],
+        "ignoredCategories": [],
+        "ignoredBots": [],
+        "actionRisk": {
+          "CHANNEL_CREATE": 10,
+          "CHANNEL_DELETE": 35,
+          "CHANNEL_UPDATE": 15,
+          "CATEGORY_CREATE": 10,
+          "CATEGORY_DELETE": 35,
+          "CATEGORY_UPDATE": 15,
+          "ROLE_CREATE": 15,
+          "ROLE_DELETE": 40,
+          "ROLE_UPDATE": 20,
+          "ROLE_POSITION_CHANGE": 20,
+          "ADMIN_PERMISSION_GRANTED": 80,
+          "WEBHOOK_CREATE": 30,
+          "WEBHOOK_DELETE": 30,
+          "WEBHOOK_UPDATE": 15,
+          "BOT_INVITED": 100,
+          "MEMBER_BAN": 25,
+          "MEMBER_KICK": 20,
+          "TIMEOUT_MEMBER": 10,
+          "EMOJI_CREATE": 10,
+          "EMOJI_DELETE": 10,
+          "EMOJI_UPDATE": 10,
+          "STICKER_CREATE": 10,
+          "STICKER_DELETE": 10,
+          "STICKER_UPDATE": 10,
+          "INTEGRATION_CREATE": 25,
+          "INTEGRATION_DELETE": 25,
+          "GUILD_UPDATE": 40,
+          "VANITY_URL_CHANGE": 150,
+          "SELF_ROLE_ESCALATION": 100,
+          "REMOVE_BOT_PERMISSIONS": 120,
+          "DELETE_LOG_CHANNEL": 120,
+          "THREAD_CREATE": 8,
+          "THREAD_DELETE": 20,
+          "THREAD_UPDATE": 10
+        },
+        "levels": [
+          {
+            "min": 200,
+            "action": "ban"
+          },
+          {
+            "min": 160,
+            "action": "strip_roles"
+          },
+          {
+            "min": 120,
+            "action": "timeout"
+          },
+          {
+            "min": 80,
+            "action": "warn"
+          },
+          {
+            "min": 50,
+            "action": "log"
+          }
+        ],
+        "timeoutMs": 86400000,
+        "protectedChannelNames": [
+          "hellsync-logs",
+          "mod-logs",
+          "audit-logs",
+          "backups"
+        ],
+        "dangerousPermissions": [
+          "8",
+          "268435456",
+          "16",
+          "4",
+          "2",
+          "536870912",
+          "32"
+        ]
+      },
+      "users": {},
+      "incidents": [],
+      "cooldowns": {},
+      "settings": {
+        "antispamEnabled": true
+      }
+    }
+  }
+}
